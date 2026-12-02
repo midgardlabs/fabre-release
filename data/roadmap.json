@@ -1,5 +1,5 @@
 {
-  "version": "0.87.0",
+  "version": "0.88.0",
   "groups": [
     {
       "name": "登录服务器",
@@ -789,8 +789,8 @@
           "status": "done"
         },
         {
-          "title": "NPC 技能 12/173",
-          "status": "in-progress"
+          "title": "NPC 技能 173/173",
+          "status": "done"
         },
         {
           "title": "公会技能 20/20",
@@ -2102,7 +2102,7 @@
           "status": "done"
         },
         {
-          "title": "脚本指令集 537/605",
+          "title": "脚本指令集 538/605",
           "status": "in-progress"
         },
         {

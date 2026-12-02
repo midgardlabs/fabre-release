@@ -1,5 +1,135 @@
 [
   {
+    "version": "0.88.0",
+    "date": "2026-12-01",
+    "changes": [
+      {
+        "type": "feature",
+        "description": "补齐 NPC 技能覆盖至 173 项, 涵盖范围异常 / 属性转换 / 召唤随从与装备破坏"
+      },
+      {
+        "type": "feature",
+        "description": "实现 `areamobuseskill` 脚本指令, 可让指定区域内指定种类的魔物施放技能"
+      },
+      {
+        "type": "feature",
+        "description": "实现公会同盟频道 `#ally`, 同一地图节点上的盟会成员可通过私聊交流"
+      },
+      {
+        "type": "feature",
+        "description": "实现可由脚本授予的基因学者技能 \"道具投掷\", 可投掷攻击道具和恢复药"
+      },
+      {
+        "type": "feature",
+        "description": "实现 `item_use_interval` 配置项, 道具使用的通用间隔默认 100 毫秒"
+      },
+      {
+        "type": "feature",
+        "description": "实现 `cashfood_use_interval` 配置项, 商城料理默认共享 60 秒使用间隔"
+      },
+      {
+        "type": "feature",
+        "description": "实现 5 项服装颜色配置, 可让婚礼 / 圣诞 / 夏日 / 韩服 / 啤酒节服装使用默认衣色"
+      },
+      {
+        "type": "feature",
+        "description": "实现 `hide_cloaked_units` 配置项, 可按单位类型隐藏新进入视野的隐身单位"
+      },
+      {
+        "type": "fix",
+        "description": "修复 `getitem` 等脚本指令读取变量失败 (不兼容变更), 物品内部名须加引号或用 ID"
+      },
+      {
+        "type": "fix",
+        "description": "修复 `getvariableofnpc` 脚本指令无法读写名称含大写字母的 NPC 变量的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复部分旧版客户端行走 / 拾取 / 丢弃 / 使用物品异常的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复部分旧版客户端在普通 NPC 商店提交的购买请求无法正确读取的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复 20170208 至 20170501 客户端无法移除备用装备的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复 20250122 起的 Main 客户端从仓库取物到背包收藏页时断开连接的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复部分装备与卡片的穿戴触发效果在重新登录后未生效的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复装备受击触发的 \"守护之光\" 未能解除并暂时防止指定异常状态的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复装备与道具对指定魔物种族或类别的经验加成未生效的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复部分消耗品的 HP / SP 自然恢复加成未生效的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复不符合等级或职业限制时仍能使用觉醒药水与菠色克药水的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复较弱的普通 / 商城料理覆盖同属性较强料理效果的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复贤者的 \"随机技能\" 抽中 \"变换成 Boss 级魔物\" 或 \"频死之术\" 后不生效的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复超级初学者满足经验条件时祈祷无法触发爆气的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复装备授予的定点回城技能无法传送的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复通过婚戒施放家庭复活技能却无法复活的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复超大的天使之赐福卷轴与超大的加速术卷轴消耗后未给队友施加效果的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复日影忍者与月影忍者在线变性后未返还专属技能点的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复 BOSS 雷达 (Convex Mirror) 不显示当前地图 Boss 位置或重生时间的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复取消战场报名或主动换图离场后未执行重新报名等待期的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复旧古城与梦魇生体研究所的部分 NPC 无法通过走近触发的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复 RODEX 跨日打开列表时未刷新发送额度及达到上限时无专用提示的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复自定义状态数据只覆盖部分字段时丢失原有设置的问题"
+      }
+    ]
+  },
+  {
     "version": "0.87.0",
     "date": "2026-10-23",
     "changes": [
