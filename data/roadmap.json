@@ -1,5 +1,5 @@
 {
-  "version": "0.88.0",
+  "version": "0.89.0",
   "groups": [
     {
       "name": "登录服务器",
@@ -1903,8 +1903,8 @@
           "status": "done"
         },
         {
-          "title": "地图标记集 76/79",
-          "status": "in-progress"
+          "title": "地图标记集 79/79",
+          "status": "done"
         },
         {
           "title": "变量存储体系",
@@ -2016,7 +2016,7 @@
           "status": "done"
         },
         {
-          "title": "管理员指令集 274/288",
+          "title": "管理员指令集 278/288",
           "status": "in-progress"
         },
         {
@@ -2102,7 +2102,7 @@
           "status": "done"
         },
         {
-          "title": "脚本指令集 538/605",
+          "title": "脚本指令集 550/605",
           "status": "in-progress"
         },
         {
@@ -2205,7 +2205,7 @@
         },
         {
           "title": "频道系统",
-          "status": "planned"
+          "status": "done"
         },
         {
           "title": "离线摆摊",

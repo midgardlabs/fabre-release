@@ -1,5 +1,67 @@
 [
   {
+    "version": "0.89.0",
+    "date": "2026-12-04",
+    "changes": [
+      {
+        "type": "feature",
+        "description": "实现公开 / 私人 / 地图聊天频道, 内置 `#global`, `#support`, `#trade`"
+      },
+      {
+        "type": "feature",
+        "description": "实现 `[map_server.channels]` 频道配置, 可设置中文频道名 / 密码 / 自动加入"
+      },
+      {
+        "type": "feature",
+        "description": "实现 `@channel` 管理员指令 (别名 `@main`), 可创建私人频道 / 管理频道 / 绑定普通聊天"
+      },
+      {
+        "type": "feature",
+        "description": "实现 `@join` 管理员指令, 可直接加入指定频道"
+      },
+      {
+        "type": "feature",
+        "description": "实现 `@fontcolor` 管理员指令, 可设置个人发言颜色"
+      },
+      {
+        "type": "feature",
+        "description": "实现 13 项 `channel_*` 脚本指令, 可创建频道 / 管理成员 / 发送频道消息"
+      },
+      {
+        "type": "feature",
+        "description": "实现 `nomapchannelautojoin` 地图标记, 可跳过指定地图的频道自动加入"
+      },
+      {
+        "type": "feature",
+        "description": "实现 `@macrochecker` 管理员指令, 可对当前或指定地图发起批量验证码检查"
+      },
+      {
+        "type": "feature",
+        "description": "实现 Main 客户端的 `/macrochecker` 批量验证码检查指令 (`20240502` 起)"
+      },
+      {
+        "type": "feature",
+        "description": "实现 `nomacrochecker` 地图标记, 可禁止指定地图的批量验证码检查"
+      },
+      {
+        "type": "feature",
+        "description": "实现 `reset` 地图标记, 普通玩家仅可在启用该标记的地图使用技能重置棒"
+      },
+      {
+        "type": "fix",
+        "description": "修复启用 `disable_commands_when_dead` 时角色死亡后仍可手动使用管理员指令的问题"
+      },
+      {
+        "type": "improve",
+        "description": "优化同盟频道 `#ally`, 支持手动加入和绑定普通聊天, 游戏管理员可配置自动加入和发言规则"
+      },
+      {
+        "type": "improve",
+        "description": "优化主频道聊天审计, 将公开 / 私人 / 地图频道的玩家发言纳入记录范围"
+      }
+    ]
+  },
+  {
     "version": "0.88.0",
     "date": "2026-12-01",
     "changes": [
