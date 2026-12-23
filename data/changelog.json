@@ -1,5 +1,99 @@
 [
   {
+    "version": "0.90.0",
+    "date": "2026-12-23",
+    "changes": [
+      {
+        "type": "feature",
+        "description": "补齐单世界分机部署: 各服务需共用 MySQL 或 MariaDB 数据库, Web 独立运行时也能上传公会徽章"
+      },
+      {
+        "type": "feature",
+        "description": "实现服务间自动重连: 重启角色服务器后, 无需跟着重启地图服务器"
+      },
+      {
+        "type": "feature",
+        "description": "实现对外端口设置: 使用端口转发时, 可为角色和地图服务器分别指定玩家连接的端口"
+      },
+      {
+        "type": "feature",
+        "description": "实现 MySQL / MariaDB 备份与恢复: 无需另装工具, 仅可恢复到同类型的空库"
+      },
+      {
+        "type": "feature",
+        "description": "实现 MySQL / MariaDB 误连保护: 搬迁登录服务器时请保留 `save/deploy.json`"
+      },
+      {
+        "type": "fix",
+        "description": "修复进入地图时读取存档失败导致银行余额显示为 0, 再次存款可能覆盖原有余额的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复进入地图时读取存档失败导致部分任务脚本误判进度的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复退出游戏时佣兵数据保存失败导致角色未存档的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复角色与地图服务分开运行时, 数据库或服务间连接短暂中断可能导致玩家退出时未存档的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复默认配置下在线人数较多时角色自动存档间隔过长的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复进入地图时断线后, 重登可能丢失技能冷却或临时加成的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复重登时恢复多项临时加成后, 角色当前 HP 或 SP 可能异常减少的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复 MySQL 或 MariaDB 连接短暂中断时玩家登录立即失败的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复其他程序长时间写入 SQLite 数据库时, 选角界面可能不显示角色的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复已断线的玩家在等待存档时仍被计入在线人数的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复角色设置 / 商人商店设置 / 组队预约保存失败时可能丢失原有内容的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复买家在离线摊位购物后立即再次查看该摊位时, 商品列表可能不显示或库存不准的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复拍卖到期结算后数据库连接中断时, 在线玩家可能收不到新邮件提示的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复 `bonus_script` 脚本指令延长加成时间或忽略重复加成时, 日志误报执行失败的问题"
+      },
+      {
+        "type": "improve",
+        "description": "调整 MySQL / MariaDB 默认库名为 `fabre` (不兼容变更): 旧服请在升级前写明原库名"
+      },
+      {
+        "type": "improve",
+        "description": "调整网络配置 (不兼容变更): 按新模板更新各服务的地址和端口字段及对应环境变量, 删除 `[cluster]` 旧地址"
+      },
+      {
+        "type": "improve",
+        "description": "优化选服和入图地址: 未指定对外 IP 时, 可按玩家所在网段选择服务器地址"
+      }
+    ]
+  },
+  {
     "version": "0.89.0",
     "date": "2026-12-04",
     "changes": [
