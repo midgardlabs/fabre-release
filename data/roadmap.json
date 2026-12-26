@@ -1,5 +1,5 @@
 {
-  "version": "0.90.0",
+  "version": "0.91.0",
   "groups": [
     {
       "name": "登录服务器",
@@ -2016,8 +2016,8 @@
           "status": "done"
         },
         {
-          "title": "管理员指令集 278/288",
-          "status": "in-progress"
+          "title": "管理员指令集 286/286",
+          "status": "done"
         },
         {
           "title": "权限组系统",
@@ -2102,7 +2102,7 @@
           "status": "done"
         },
         {
-          "title": "脚本指令集 550/605",
+          "title": "脚本指令集 598/605",
           "status": "in-progress"
         },
         {
