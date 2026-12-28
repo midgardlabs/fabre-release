@@ -1,5 +1,127 @@
 [
   {
+    "version": "0.92.0",
+    "date": "2026-12-28",
+    "changes": [
+      {
+        "type": "feature",
+        "description": "实现 `useatcmd` 脚本指令, 执行管理员指令时检查地图限制, 优先触发符合等级要求的绑定脚本"
+      },
+      {
+        "type": "feature",
+        "description": "实现 `query_sql` 脚本指令, 可用服务器的数据库权限读写游戏数据, 请只加载可信脚本"
+      },
+      {
+        "type": "feature",
+        "description": "实现 `query_logsql` 脚本指令, 可读写游戏日志, 与游戏数据共用数据库和写入权限"
+      },
+      {
+        "type": "feature",
+        "description": "实现 `changesex` 脚本指令, 切换账号性别并将该账号下所有角色改为同一性别"
+      },
+      {
+        "type": "feature",
+        "description": "实现 `changecharsex` 脚本指令, 从 `20141016` 版客户端起可单独切换指定角色的性别"
+      },
+      {
+        "type": "feature",
+        "description": "实现通过脚本变更离线店主的性别, 店铺会先关闭, 关店后若变更失败不会自动重开"
+      },
+      {
+        "type": "feature",
+        "description": "补齐角色参数 `Font` 的读写, 脚本可直接查询和设置角色字体"
+      },
+      {
+        "type": "feature",
+        "description": "补齐物品使用脚本和成就脚本对全局函数的支持, 单独重载对应数据库时可直接调用已加载的函数"
+      },
+      {
+        "type": "fix",
+        "description": "修复复兴后部分副本传送门失效, 复制的商店无法交易, 多层复制的 NPC 无法触发的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复卸载含复制 NPC 的脚本文件时, 其他文件中的原 NPC 和同源副本也被移除的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复复制未放置在地图上的 NPC 时, 副本未继承隐藏, 伪装或禁用状态的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复部分抽奖和精炼 NPC 因直接调用全局函数而无法正常对话的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复缺少仅供另一种复兴模式使用的函数时, 当前模式的脚本无法重载的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复 `callfunc`, `is_function` 脚本指令混淆仅大小写不同的全局函数的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复 `is_function` 脚本指令将编译失败的全局函数判为可用的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复 NPC 定时器未附加玩家时, 将队伍名单写入局部数组会导致脚本提前结束的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复脚本误用角色参数接收队伍或公会成员编号时, 可能改写角色金钱等参数的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复 `jump_zero` 脚本指令使用函数返回的跳转标签时脚本无法编译的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复未附加玩家时, 脚本用角色变量或参数执行 `switch` 仍会进入分支的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复部分旧版客户端显示的 NPC 任务图标和临时标记有误的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复任务标记的条件脚本移动 NPC 后, 标记仍在原位置显示或隐藏的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复任务标记的显示条件触发自身刷新时可能反复执行而无法结束的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复成就和任务标记的条件脚本在首次判定后继续执行, 可能改写结果或干扰对话的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复成就和任务标记的条件脚本以独立语句块开头时, 后续语句无法编译的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复 `atcommand`, `charcommand` 脚本指令未附加玩家时无法执行管理员指令的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复脚本调用 `@set` 管理员指令时无法读写离线店主角色参数的问题"
+      },
+      {
+        "type": "fix",
+        "description": "修复 `20141016` 及更新版客户端上报的性别与存档不符时, 进图后角色外观和脚本读数有误的问题"
+      },
+      {
+        "type": "improve",
+        "description": "调整内部通信配置 (不兼容变更), 将配置名中的 `cluster` 改为 `internal`, 环境变量同步改名"
+      },
+      {
+        "type": "improve",
+        "description": "调整分进程部署要求 (不兼容变更), 各服务须同步升级或回退, 回退前请核对数据库版本和脚本调整 VIP 的记录"
+      }
+    ]
+  },
+  {
     "version": "0.91.0",
     "date": "2026-12-27",
     "changes": [

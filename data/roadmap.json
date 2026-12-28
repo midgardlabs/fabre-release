@@ -1,5 +1,5 @@
 {
-  "version": "0.91.0",
+  "version": "0.92.0",
   "groups": [
     {
       "name": "登录服务器",
@@ -2102,7 +2102,7 @@
           "status": "done"
         },
         {
-          "title": "脚本指令集 598/605",
+          "title": "脚本指令集",
           "status": "in-progress"
         },
         {
